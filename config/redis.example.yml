@@ -1,0 +1,7 @@
+address: [127.0.0.1:16379]
+username: ""
+password: "__LOCAL_PASSWORD__"
+redisMode: standalone
+db: 0
+maxRetry: 10
+poolSize: 100

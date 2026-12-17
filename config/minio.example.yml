@@ -1,0 +1,7 @@
+bucket: openim
+accessKeyID: root
+secretAccessKey: "__LOCAL_PASSWORD__"
+sessionToken: ""
+internalAddress: 127.0.0.1:10005
+externalAddress: http://127.0.0.1:10005
+publicRead: false

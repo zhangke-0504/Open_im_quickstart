@@ -1,0 +1,15 @@
+/learning/other_projects/
+/.local/
+/.env
+/_output/
+/logs/
+
+# setup.ps1 generates these with private, local credentials.
+/config/mongodb.yml
+/config/redis.yml
+/config/minio.yml
+
+# openspec 代理目录
+/.agent/
+/.claude/
+/.codex/
